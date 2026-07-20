@@ -1,37 +1,37 @@
 /* ══════════════════════════════════════════════════════
    NOBSED ENGINEERING LIMITED — Shared Stylesheet
-   Brand: Navy #0e1726 · Teal #16a3c6 · Slate accents (green & gold retired)
+   Brand: Navy #142E5B · Teal #F95D0A · Slate accents (green & gold retired)
 ═══════════════════════════════════════════════════════ */
 
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
     /* ── Slate / Ink (refined, premium) ── */
-  --navy:         #0e1726;
-  --navy-dark:    #070c15;
-  --navy-mid:     #1c2b44;
+  --navy:         #142E5B;
+  --navy-dark:    #0D1F3F;
+  --navy-mid:     #22406B;
   --navy-light:   #e9edf3;
   --navy-pale:    #f4f6f9;
-  --blue:         #16a3c6;
-  --blue-dark:    #1187a6;
-  --blue-mid:     #34bcdc;
-  --blue-light:   #e2f5fa;
+  --blue:         #F95D0A;
+  --blue-dark:    #D94E05;
+  --blue-mid:     #FF7A33;
+  --blue-light:   #FFF1EA;
 
   /* ── Green remapped to slate (green retired) ── */
-  --green:        #14202f;
-  --green-dark:   #0b131d;
-  --green-mid:    #1c2b44;
+  --green:        #142E5B;
+  --green-dark:   #0D1F3F;
+  --green-mid:    #22406B;
   --green-light:  #eef1f5;
   --green-pale:   #f5f7f9;
 
   /* ── Gold accent (signature) ── */
-  --gold:         #16a3c6;
-  --gold-dark:    #1187a6;
-  --gold-light:   #e2f5fa;
+  --gold:         #F95D0A;
+  --gold-dark:    #D94E05;
+  --gold-light:   #FFF1EA;
 
   /* ── Neutrals ── */
-  --charcoal:     #14181f;
-  --charcoal-2:   #2d3748;
+  --charcoal:     #2B303C;
+  --charcoal-2:   #383B45;
   --mid:          #515a66;
   --muted:        #8a93a0;
   --border:       #e6e8ec;
@@ -441,3 +441,8 @@ footer { background:var(--charcoal); color:rgba(255,255,255,.7); padding:4rem 0 
 .btn-teal{background:var(--blue);color:#fff}
 .btn-teal:hover{background:var(--blue-dark);transform:translateY(-2px);box-shadow:0 8px 24px rgba(22,163,198,.4)}
 .btn-teal svg{fill:none;stroke:#fff}
+
+/* ── Rebrand: NEL logo sits on its native white; round it into a chip on dark surfaces ── */
+.footer-brand .nav-logo-img,
+.mobile-nav-logo img { background:#fff; border-radius:9px; padding:5px; }
+.footer-brand .nav-logo-img { height:42px; }
